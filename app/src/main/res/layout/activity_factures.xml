@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp"
+    android:background="#FAF8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Spinner
+            android:id="@+id/spinnerGroupes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerSites"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Liste des étudiants"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp"/>
+
+        <ListView
+            android:id="@+id/listeEtudiants"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:dividerHeight="1dp"
+            android:choiceMode="multipleChoice"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etRemarque"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Remarque (facultative)"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#888" />
+
+        <Button
+            android:id="@+id/btnValider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#6C4EBE"
+            android:textColor="#FFFFFF"
+            android:text="Valider la présence"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:background="@drawable/rounded_button" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

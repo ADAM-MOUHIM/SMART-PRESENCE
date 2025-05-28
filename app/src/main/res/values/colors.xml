@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#82F0DD</color>
+    <color name="green">#009874</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="colorSecondary">#00CEC9</color>
+    <color name="colorSecondaryVariant">#00AFAA</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <color name="background">#F1FDFB</color>
+    <color name="surface">#E0F2F1</color>
+    <color name="black">#000000</color>
+
+    <color name="colorPrimaryVariant">#009874</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+</resources>

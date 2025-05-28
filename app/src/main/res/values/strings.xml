@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Emsi SmartPresence</string>
+    <string name="text">Welcome</string>
+    <string name="logo_user">Mr/Ms</string>
+    <string name="title_activity_maps">MAP</string>
+    <string-array name="jours_semaines">
+        <item>Lundi</item>
+        <item>Mardi</item>
+        <item>Mercredi</item>
+        <item>Jeudi</item>
+        <item>Vendredi</item>
+        <item>Samedi</item>
+    </string-array>
+
+</resources>
